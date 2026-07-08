@@ -18,6 +18,6 @@ Soy profesora investigadora. Me especializo en el análisis de datos educativos,
 ---
 
 ### 🔗 Proyectos y Enlaces de Interés
-- 🚀 **Portafolio / Proyectos:** [Enlace a tu mapa conceptual en GitHub Pages o proyectos personales]
+- 🚀 **Portafolio / Proyectos:** (https://rousita.github.io/mapa-vibecoding/)
 - 👥 **Redes Académicas / Profesionales:** (https://www.linkedin.com/in/rosa-ulloa/)
 - 📧 **Contacto:** rosa.ulloa@academicos.udg.mx
