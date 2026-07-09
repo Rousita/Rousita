@@ -19,7 +19,7 @@ Soy profesora investigadora. Me especializo en el análisis de datos educativos,
 
 ### 🔗 Proyectos y Enlaces de Interés
 - 🚀 [Ver mi Mapa Conceptual Interactivo de IA](https://rousita.github.io/mapa-vibecoding/)
-- 🧠 [Ver un simulador interactivo del modelo Samejima (TRI)] (https://rousita.github.io/Simulador_ModSamejima/)
+- 🧠 [Ver un simulador interactivo del modelo Samejima (TRI)](https://rousita.github.io/Simulador_ModSamejima/)
 - 🤖 [Ver el Código de mi Agente Inteligente] 
 - 👥 **Redes Académicas / Profesionales:** (https://www.linkedin.com/in/rosa-ulloa/)
 - 📧 **Contacto:** rosa.ulloa@academicos.udg.mx
